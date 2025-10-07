@@ -1,0 +1,43 @@
+PROJECT TITLE:
+COVID-19 Data Analysis - Vaccination Impact Visualization (Python)
+
+PROJECT DESCRIPTION:
+A professional data analysis project demonstrating real-world Python skills for business intelligence and research applications.
+
+This project showcases:
+
+DATA PROCESSING & ANALYSIS:
+• Loading and cleaning large datasets (93MB+ CSV)
+• Time-series analysis with pandas
+• Multi-country comparative analysis
+• Statistical summary generation
+• Handling missing data and edge cases
+
+VISUALIZATION:
+• Publication-quality matplotlib charts
+• Multi-panel comparative visualizations
+• Dual-axis plotting for correlated metrics
+• Professional color schemes and formatting
+
+TECHNICAL SKILLS:
+• Python 3 with pandas, matplotlib, numpy
+• Jupyter notebooks for reproducible research
+• Clean, well-documented code
+• Data storytelling and narrative analysis
+
+THE DELIVERABLE:
+Complete Jupyter notebook analyzing COVID-19 vaccination impact across 5 countries, with professional visualizations showing vaccination rollout patterns and case trend correlations.
+
+BUSINESS APPLICATIONS:
+The same analytical framework applies to:
+- Sales and revenue trending
+- Customer behavior analysis
+- Market research and competitor tracking
+- Healthcare outcomes research
+- Financial performance metrics
+- Operations and supply chain analytics
+
+This demonstrates the ability to take raw data, process it efficiently, extract insights, and communicate findings through clear visualizations - essential skills for any data-driven organization.
+
+Dataset: Our World in Data COVID-19 public dataset
+Tools: Python, pandas, matplotlib, Jupyter
